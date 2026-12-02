@@ -172,7 +172,7 @@
   .band-meta{font-size:11.5px;font-weight:500;letter-spacing:.08em;color:rgba(12,35,64,.55)}
 
   /* ===== Featured project ===== */
-  .featured-band{border-bottom:1px solid rgba(12,35,64,.12)}
+  .featured-band{border-bottom:1px solid rgba(12,35,64,.12);scroll-margin-top:12px}
   .featured{display:flex;flex-wrap:wrap;gap:clamp(28px,4vw,56px);padding-top:clamp(32px,5vw,52px);padding-bottom:clamp(32px,5vw,52px);align-items:center}
   .featured-copy{flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:16px}
   .tag-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -436,9 +436,9 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path class="i-spark" d="M12 4 Q13.2 10.8 20 12 Q13.2 13.2 12 20 Q10.8 13.2 4 12 Q10.8 10.8 12 4 Z"></path></svg>
             <div class="focus-title">Frontier AI</div>
           </div>
-          <div class="focus-count">2 projects</div>
+          <div class="focus-count">1 project</div>
         </div>
-        <p>AI-accelerated threats and controls.</p>
+        <p>Controls for AI-accelerated threats.</p>
       </a>
       <a class="focus-item" href="#quantum-pqc" data-area="pqc">
         <div class="focus-row">
@@ -446,11 +446,11 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"></circle><g class="i-orbit"><ellipse cx="12" cy="12" rx="9" ry="4"></ellipse><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(66 12 12)"></ellipse></g></svg>
             <div class="focus-title">Quantum / PQC</div>
           </div>
-          <div class="focus-count">2 projects</div>
+          <div class="focus-count">1 project</div>
         </div>
-        <p>Preparing for the post-quantum shift.</p>
+        <p>Tracking post-quantum readiness.</p>
       </a>
-      <a class="focus-item" href="/Cyber-Tech-Risk-Quantification/" data-area="crq">
+      <a class="focus-item" href="#risk-quantification" data-area="crq">
         <div class="focus-row">
           <div class="focus-name">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16"></path><path class="i-curve" pathLength="1" d="M6 20c2.5 0 3.5-11 6-11s3.5 11 6 11"></path></svg>
@@ -508,7 +508,7 @@
 <div id="work" class="work-band">
   <div class="wrap work-band-inner">
     <div class="band-label">SELECTED WORK</div>
-    <div class="band-meta">06 PROJECTS</div>
+    <div class="band-meta">05 PROJECTS</div>
   </div>
 </div>
 
@@ -571,8 +571,48 @@
   </div>
 </section>
 
+<!-- ===== FEATURED PROJECT: FRONTIER AI CONTROLS ===== -->
+<section id="frontier-ai" class="featured-band">
+  <div class="wrap featured" data-area="ai">
+    <div class="featured-copy">
+      <div class="tag-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path class="i-spark" d="M12 4 Q13.2 10.8 20 12 Q13.2 13.2 12 20 Q10.8 13.2 4 12 Q10.8 10.8 12 4 Z"></path></svg>
+        <div class="tag">FRONTIER AI · CONTROLS</div>
+        <div class="tag">PROTOTYPE</div>
+        <div class="tag-live">LIVE</div>
+      </div>
+      <h2 class="featured-title" style="margin:0">Frontier AI Controls</h2>
+      <p>Attacks that took weeks now take hours, and defenses have to keep up. An executive brief and interactive dashboard of the security controls that most reduce frontier-AI risk for a regulated bank — ranked by risk-reduction value and mapped to the vendor landscape.</p>
+      <a href="/Frontier-AI-Controls/" class="featured-link">Open Frontier AI Controls <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <a href="/Frontier-AI-Controls/" class="featured-shot crq" aria-label="Open Frontier AI Controls">
+      <img src="assets/frontier-ai-controls.png?v=20261201" alt="Screenshot of the Frontier AI Controls executive brief: how long a new weakness stays open, before and now">
+    </a>
+  </div>
+</section>
+
+<!-- ===== FEATURED PROJECT: PQC READINESS MONITOR ===== -->
+<section id="quantum-pqc" class="featured-band">
+  <div class="wrap featured" data-area="pqc">
+    <div class="featured-copy">
+      <div class="tag-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"></circle><g class="i-orbit"><ellipse cx="12" cy="12" rx="9" ry="4"></ellipse><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(66 12 12)"></ellipse></g></svg>
+        <div class="tag">QUANTUM · PQC MONITOR</div>
+        <div class="tag">PROTOTYPE</div>
+        <div class="tag-live">LIVE</div>
+      </div>
+      <h2 class="featured-title" style="margin:0">Financial Sector PQC Readiness Monitor</h2>
+      <p>Post-quantum readiness tracked across the 100 largest U.S. financial institutions and 100 key third-party providers to the sector. The monitor brings together the public evidence of preparation and shows how strong that evidence is, with a daily automated check of whether each bank's website already uses quantum-safe encryption and a running review of standards and guidance.</p>
+      <a href="/PQC-Readiness-Monitor/" class="featured-link">Open the PQC Readiness Monitor <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <a href="/PQC-Readiness-Monitor/" class="featured-shot crq" aria-label="Open the Financial Sector PQC Readiness Monitor">
+      <img src="assets/pqc-readiness-monitor.png?v=20261201" alt="Screenshot of the PQC Readiness Monitor home page: headline counts of institutions and providers preparing for quantum-safe security">
+    </a>
+  </div>
+</section>
+
 <!-- ===== FEATURED PROJECT: CRQ PLATFORM ===== -->
-<section class="featured-band">
+<section id="risk-quantification" class="featured-band">
   <div class="wrap featured" data-area="crq">
     <div class="featured-copy">
       <div class="tag-row">
@@ -582,92 +622,12 @@
         <div class="tag-live">LIVE</div>
       </div>
       <h2 class="featured-title" style="margin:0">Cyber &amp; Tech Risk Quantification Platform</h2>
-      <p>An interactive prototype of a cyber &amp; technology risk quantification platform: FAIR-based Monte Carlo simulation with a real in-browser engine, decision-first governance, and regulator-grade defensibility — reproducible seeded runs, provenance-tiered inputs, and an append-only challenge ledger. A role switcher shows the platform as the first line, second line, model risk, and executives would each see it. All data is simulated.</p>
-      <a href="/Cyber-Tech-Risk-Quantification/" class="featured-link">Open the prototype <span class="arr" aria-hidden="true">→</span></a>
+      <p>CTRQ turns cyber and technology risk into a dollar figure set against the limit the board agreed: what a typical year and a bad year could cost, compared with risk appetite and the insurance tower. Every analysis names the decision it informs, every input shows its source and strength, an independent team challenges the numbers, and any past result can be re-run. Written for non-specialists. All data is simulated.</p>
+      <a href="/Cyber-Tech-Risk-Quantification/" class="featured-link">Open CTRQ <span class="arr" aria-hidden="true">→</span></a>
     </div>
-    <a href="/Cyber-Tech-Risk-Quantification/" class="featured-shot crq" aria-label="Open the Cyber &amp; Tech Risk Quantification Platform prototype">
-      <img src="assets/crq-platform.png?v=20260710" alt="Screenshot of the CRQ platform portfolio dashboard">
+    <a href="/Cyber-Tech-Risk-Quantification/" class="featured-shot crq" aria-label="Open the Cyber &amp; Tech Risk Quantification Platform">
+      <img src="assets/crq-platform.png?v=20261201" alt="Screenshot of the CTRQ home page: a live ransomware loss model showing what a bad year could cost">
     </a>
-  </div>
-</section>
-
-<!-- ===== PROJECT GRID ===== -->
-<section class="grid-band">
-  <div class="wrap">
-
-    <div id="frontier-ai" class="grid-hd" data-area="ai">
-      <div class="grid-hd-name">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 4 Q13.2 10.8 20 12 Q13.2 13.2 12 20 Q10.8 13.2 4 12 Q10.8 10.8 12 4 Z"></path></svg>
-        <div class="band-label">FRONTIER AI</div>
-      </div>
-      <div class="band-meta">2 PROJECTS</div>
-    </div>
-    <div class="grid">
-
-      <a href="/Evaluating-Frontier-AI-Risk/" class="card" data-area="ai">
-        <div class="card-top">
-          <div class="card-cat">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path class="i-spark" d="M12 4 Q13.2 10.8 20 12 Q13.2 13.2 12 20 Q10.8 13.2 4 12 Q10.8 10.8 12 4 Z"></path></svg>
-            <div class="card-cat-label">FRONTIER AI · EXECUTIVE BRIEFING</div>
-          </div>
-          <div class="card-nums"><div class="card-proto">PROTOTYPE</div><div class="card-live">LIVE</div><div class="card-no">02</div></div>
-        </div>
-        <div class="card-title">Evaluating Frontier AI Risk</div>
-        <p>As attacks accelerate, does patching faster still reduce risk? A five-part interactive briefing on AI-accelerated cyber threats and executive oversight.</p>
-        <div class="card-cta">View live <span class="arr" aria-hidden="true">→</span></div>
-      </a>
-
-      <a href="/Frontier-AI-Controls/" class="card" data-area="ai">
-        <div class="card-top">
-          <div class="card-cat">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path class="i-spark" d="M12 4 Q13.2 10.8 20 12 Q13.2 13.2 12 20 Q10.8 13.2 4 12 Q10.8 10.8 12 4 Z"></path></svg>
-            <div class="card-cat-label">FRONTIER AI · CONTROLS</div>
-          </div>
-          <div class="card-nums"><div class="card-proto">PROTOTYPE</div><div class="card-live">LIVE</div><div class="card-no">03</div></div>
-        </div>
-        <div class="card-title">Frontier AI Controls</div>
-        <p>The ten security controls that most reduce frontier-AI risk for a regulated bank — ranked by risk-reduction value and mapped to the vendor landscape.</p>
-        <div class="card-cta">View live <span class="arr" aria-hidden="true">→</span></div>
-      </a>
-
-    </div>
-
-    <div id="quantum-pqc" class="grid-hd" data-area="pqc">
-      <div class="grid-hd-name">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"></circle><ellipse cx="12" cy="12" rx="9" ry="4"></ellipse><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(66 12 12)"></ellipse></svg>
-        <div class="band-label">QUANTUM / PQC</div>
-      </div>
-      <div class="band-meta">2 PROJECTS</div>
-    </div>
-    <div class="grid">
-
-      <a href="/PQC-Readiness-Monitor/" class="card" data-area="pqc">
-        <div class="card-top">
-          <div class="card-cat">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"></circle><g class="i-orbit"><ellipse cx="12" cy="12" rx="9" ry="4"></ellipse><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(66 12 12)"></ellipse></g></svg>
-            <div class="card-cat-label">QUANTUM · PQC MONITOR</div>
-          </div>
-          <div class="card-nums"><div class="card-proto">PROTOTYPE</div><div class="card-live">LIVE</div><div class="card-no">04</div></div>
-        </div>
-        <div class="card-title">Financial Sector PQC Readiness Monitor</div>
-        <p>Post-quantum readiness tracked across the top 100 U.S. financial institutions and the 100 largest third-party providers to the sector — with a live intelligence feed of standards, policy, and sector news.</p>
-        <div class="card-cta">View live <span class="arr" aria-hidden="true">→</span></div>
-      </a>
-
-      <a href="/Preparing-for-Q-Day/" class="card" data-area="pqc">
-        <div class="card-top">
-          <div class="card-cat">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"></circle><g class="i-orbit"><ellipse cx="12" cy="12" rx="9" ry="4"></ellipse><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(66 12 12)"></ellipse></g></svg>
-            <div class="card-cat-label">QUANTUM · STRATEGY BRIEFING</div>
-          </div>
-          <div class="card-nums"><div class="card-proto">PROTOTYPE</div><div class="card-live">LIVE</div><div class="card-no">05</div></div>
-        </div>
-        <div class="card-title">Preparing for Q-Day</div>
-        <p>Quantum computing will eventually break the encryption the financial system runs on. A strategic framework for the transition: internal migration, sector coordination, and collective vendor leverage.</p>
-        <div class="card-cta">View live <span class="arr" aria-hidden="true">→</span></div>
-      </a>
-
-    </div>
   </div>
 </section>
 
@@ -736,7 +696,7 @@
       var current = parseFloat(spacer.style.height) || 0;
       var base = document.documentElement.scrollHeight - current;
       var extra = 0;
-      if (target && (id === 'frontier-ai' || id === 'quantum-pqc')) {
+      if (target && (id === 'frontier-ai' || id === 'quantum-pqc' || id === 'risk-quantification')) {
         var targetY = target.getBoundingClientRect().top + window.scrollY - 12;
         extra = Math.max(0, Math.ceil(targetY - (base - window.innerHeight)));
       }
