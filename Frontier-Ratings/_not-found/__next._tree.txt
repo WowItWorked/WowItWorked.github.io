@@ -1,4 +1,0 @@
-:HL["/Frontier-Ratings/_next/static/chunks/0grn_oo7qcj9s.css","style"]
-2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"NiPBUjI8Ou8KnZbgWg7RT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
