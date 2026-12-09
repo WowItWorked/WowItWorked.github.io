@@ -43,17 +43,30 @@
 <h2>What is collected</h2>
 <p><strong>Hosting logs.</strong> The site is served by GitHub Pages through Cloudflare. Like any web server, those services receive your IP address, browser type, and the pages you request, and may keep standard access logs for security and operation under their own policies: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
 <p><strong>Aggregate analytics.</strong> The site uses Cloudflare Web Analytics, which counts page views without cookies, fingerprinting, or tracking across sites. The author sees aggregate numbers only.</p>
-<p><strong>Fonts.</strong> Typefaces are loaded from Google Fonts, which receives your IP address when the font files are requested. See <a href="https://developers.google.com/fonts/faq/privacy">Google's font privacy notice</a>.</p>
+<p><strong>Outside services.</strong> Pages and their code, styles, and fonts are served from this site. One tool also requests data from outside services while you use it, and each of those services receives your IP address and browser type with the request:</p>
+<ul>
+<li><strong>PQC Readiness Monitor:</strong> each time the page loads, it requests recent items from the Federal Register API (www.federalregister.gov), the GOV.UK Search API (www.gov.uk), and the Hacker News search API run by Algolia (hn.algolia.com). The requests carry only fixed search terms, never anything you entered or anything stored in your browser.</li>
+<li>The home page, Readiness Signal, Frontier Ratings, Frontier AI Controls, the Cyber &amp; Tech Risk Quantification Platform, Evaluating Frontier AI Risk, Preparing for Q-Day, and Tech Risk Tracker contact no outside services.</li>
+</ul>
 
 <h2>What stays on your device</h2>
-<p>Nothing. Readiness Signal and this home page use no cookies, local storage, or other browser storage.</p>
+<p>No tool sets cookies. Some tools save your preferences or your own work in your browser's storage (local storage, and IndexedDB for Frontier Ratings attachments) so they are still there on your next visit:</p>
+<ul>
+<li><strong>Home page:</strong> whether you paused the page's motion.</li>
+<li><strong>Frontier Ratings:</strong> your light or dark theme choice, your shortlist, and any evaluations you create, including files you attach to them.</li>
+<li><strong>PQC Readiness Monitor:</strong> your display preferences, whether you dismissed the prototype banner, and the live-feed items it has already fetched.</li>
+<li><strong>Cyber &amp; Tech Risk Quantification Platform:</strong> the role view you chose and which page guides you opened or closed.</li>
+<li><strong>Tech Risk Tracker:</strong> the catch-up briefs you save.</li>
+</ul>
+<p>Readiness Signal, Frontier AI Controls, Evaluating Frontier AI Risk, and Preparing for Q-Day store nothing.</p>
+<p>What is stored stays on your device. No tool sends it anywhere; it leaves your browser only if you export a Frontier Ratings evaluation to a file yourself. Clearing this site's data in your browser settings removes all of it.</p>
 
 <h2>What is not done</h2>
 <p>No advertising networks, no social-media pixels, no third-party trackers, no email list, no newsletter. Outbound links to sources go to those sites' own pages under their own policies.</p>
 
 <h2>Contact</h2>
 <p>Questions about this notice: see <a href="/contact.html">contact</a>.</p>
-<p class="meta">Last updated September 2026</p>
+<p class="meta">Last updated December 2026</p>
   </article>
 </section>
 </main>
